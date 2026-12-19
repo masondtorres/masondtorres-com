@@ -1,24 +1,17 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import { locales, hrefs, languageTags, languages } from "@/lib/locales";
 import { featuredProjects, websites } from "@/lib/projects";
 import { getBooks } from "@/lib/catalog";
 import { BookCard } from "@/components/BookCard";
 
-export const dynamicParams = false;
-export function generateStaticParams() { return ["es","de","pt-br"].map(locale => ({locale})); }
-export async function generateMetadata({params}) {
-  const { locale } = await params;
-  if (!Object.hasOwn(locales, locale) || locale === "en") notFound();
+export function localizedMetadata(locale) {
   const d = locales[locale];
   return { title: d.title, description: d.lead, alternates: {canonical: hrefs[locale], languages},
     openGraph: { title: d.title, description: d.lead, url: hrefs[locale],
       locale: {es:"es_ES",de:"de_DE","pt-br":"pt_BR"}[locale], images: ["/opengraph-image"] },
     twitter: { title: d.title, description: d.lead, images: ["/opengraph-image"] } };
 }
-export default async function LocalizedHome({ params }) {
-  const { locale } = await params;
-  if (!Object.hasOwn(locales, locale) || locale === "en") notFound();
+export default async function LocalizedHome({ locale }) {
   const d = locales[locale];
   const featured = (await getBooks()).filter((book) => book.featured && book.status === "Available Now").slice(0, 3);
   const targets = ["/books?subject=Faith%20%26%20Family","https://gtplaybook.com","https://vols4vets.com","https://smokyinsider.com"];
