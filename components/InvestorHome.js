@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { investorCopy } from "@/lib/investor-copy";
 import { hrefs, languages, languageTags } from "@/lib/locales";
 
@@ -53,7 +52,7 @@ export default function InvestorHome({locale}) {
     </div></section>
     <section id="publishing" className="section section-contrast investor-publishing"><div className="shell">
       <h2>{d.publishingTitle}</h2><p className="lead compact">{d.publishing}</p>
-      <div className="actions"><a className="button button-secondary" href="https://towersbooks.com">{d.towers}</a><Link className="text-link" href="/books">{d.catalog}</Link><Link className="text-link" href="/projects">{d.projects}</Link></div>
+      <div className="actions"><a className="button button-secondary" href="https://towersbooks.com">{d.towers}</a><a className="text-link" href="https://towersbooks.com/books">{d.catalog}</a><a className="text-link" href="https://towersbooks.com/projects">{d.projects}</a></div>
       {locale !== "en" && <p className="investor-note">{d.english}</p>}
     </div></section>
     <section id="about" className="section shell"><h2>Mason Torres</h2><p className="lead compact">{d.about}</p></section>

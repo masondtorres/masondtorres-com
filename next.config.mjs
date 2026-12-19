@@ -15,7 +15,12 @@ const nextConfig = {
         has: [{ type: "host", value: "www.masondtorres.com" }],
         destination: "https://masondtorres.com/:path*",
         permanent: true
-      }
+      },
+      { source: "/books", destination: "https://towersbooks.com/books", permanent: true },
+      { source: "/books/:slug", destination: "https://towersbooks.com/books/:slug", permanent: true },
+      { source: "/projects", destination: "https://towersbooks.com/projects", permanent: true },
+      { source: "/resources", destination: "https://towersbooks.com/resources", permanent: true },
+      { source: "/about", destination: "https://towersbooks.com/authors/mason-torres", permanent: true }
     ];
   },
   async headers() {
