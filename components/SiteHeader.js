@@ -4,7 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { locales, languageTags, hrefs, localeForPath } from "@/lib/locales";
 const paths = ["/books", "/projects", "/websites", "/resources", "/about"];
-const pills = {en:"EN",es:"ES",de:"DE","pt-br":"PT-BR"};
+const pills = {en:"EN",es:"ES",de:"DE","pt-br":"PT-BR",fr:"FR"};
 
 export function SiteHeader() {
   const pathname = usePathname() || "/";

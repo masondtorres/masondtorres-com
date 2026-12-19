@@ -8,7 +8,7 @@ export function localizedMetadata(locale) {
   const d = locales[locale];
   return { title: d.title, description: d.lead, alternates: {canonical: hrefs[locale], languages},
     openGraph: { title: d.title, description: d.lead, url: hrefs[locale],
-      locale: {es:"es_ES",de:"de_DE","pt-br":"pt_BR"}[locale], images: ["/opengraph-image"] },
+      locale: {es:"es_ES",de:"de_DE","pt-br":"pt_BR",fr:"fr_FR"}[locale], images: ["/opengraph-image"] },
     twitter: { title: d.title, description: d.lead, images: ["/opengraph-image"] } };
 }
 export default async function LocalizedHome({ locale }) {
