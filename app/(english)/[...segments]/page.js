@@ -233,6 +233,11 @@ export default async function CatchAllPage({ params }) {
     const books = await getBooks();
     return (
       <section className="shell section prose-page about-page">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org", "@type": "ProfilePage", "@id": `${baseUrl}/about#profile`,
+          "url": `${baseUrl}/about`, "name": "About Mason Torres", "inLanguage": "en",
+          "mainEntity": {"@id": `${baseUrl}/#person`}
+        }) }} />
         <p className="eyebrow">About</p>
         <h1>Mason Torres</h1>
         <p className="lead compact">Mason Torres is an author with {books.length} published books in the catalog, entrepreneur, operator, U.S. Air Force veteran, husband, and father of 13.</p>

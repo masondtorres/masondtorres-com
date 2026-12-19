@@ -1,7 +1,6 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect } from "react";
 import { locales, languageTags, hrefs, localeForPath } from "@/lib/locales";
 const paths = ["/books", "/projects", "/websites", "/resources", "/about"];
 const pills = {en:"EN",es:"ES",de:"DE","pt-br":"PT-BR",fr:"FR"};
@@ -11,9 +10,8 @@ export function SiteHeader() {
   const locale = localeForPath(pathname);
   const lang = languageTags[locale];
   const d = locales[locale];
-  useEffect(() => { document.documentElement.lang = lang; }, [lang]);
   const menu = () => paths.map((path,i) => (
-    <Link key={path} href={locale === "en" ? path : hrefs[locale] + "#" + path.slice(1)}>{d.nav[i]}</Link>
+    <Link key={path} onClick={event => event.currentTarget.closest("details")?.removeAttribute("open")} href={locale === "en" ? path : hrefs[locale] + "#" + path.slice(1)}>{d.nav[i]}</Link>
   ));
   return <header className="site-header" lang={lang}>
     <a className="skip-link" href="#main-content">{d.skip}</a>
