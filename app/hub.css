@@ -40,3 +40,15 @@
   .family-band-inner { align-items: flex-start; flex-direction: column; }
   .site-header nav, .site-footer nav { justify-content: flex-start; }
 }
+
+/* Language control is secondary to main navigation, with wrapped touch targets. */
+.language-strip {background:var(--soft);border-top:1px solid var(--line)}
+.site-header .language-inner {display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:6px;padding:4px 0}
+.language-inner > span {font-size:.7rem;color:var(--muted);font-weight:800;letter-spacing:.07em;text-transform:uppercase;margin-right:4px}
+.site-header .language-inner a {min-width:42px;min-height:44px;padding:5px 8px;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:999px;background:var(--white);font-size:.8rem;line-height:1.2}
+.site-header .language-inner a[aria-current] {background:var(--accent);border-color:var(--accent);color:var(--white)}
+.locale-card-grid {margin-top:24px}
+.locale-resources {padding-inline-start:22px}
+.locale-resources p {margin-top:3px}
+.locale-note {margin-top:22px;color:var(--muted)}
+@media(max-width:480px){.site-header .language-inner{justify-content:center}.site-header .language-inner a{min-width:44px}.locale-content h1{overflow-wrap:break-word}}

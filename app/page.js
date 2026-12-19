@@ -3,6 +3,10 @@ import { getBooks } from "@/lib/catalog";
 import { featuredProjects, websites } from "@/lib/projects";
 import { BookCard } from "@/components/BookCard";
 
+import { languages } from "@/lib/locales";
+
+export const metadata = { alternates: { canonical: "/", languages } };
+
 const startPaths = [
   { href: "/books?subject=Faith%20%26%20Family", label: "Faith & family", detail: "Devotionals, household systems, and Christian living." },
   { href: "https://gtplaybook.com", label: "Independent dealers", detail: "Books, free tools, and direct help from the store." },
