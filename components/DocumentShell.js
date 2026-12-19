@@ -1,5 +1,6 @@
 import "@/app/globals.css";
 import "@/app/hub.css";
+import "@/app/investor.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { structuredData } from "@/lib/site-metadata";

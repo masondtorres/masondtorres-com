@@ -1,3 +1,3 @@
-import LocalizedHome, { localizedMetadata } from "@/components/LocalizedHome";
-export const metadata = localizedMetadata("de");
-export default function Page() { return <LocalizedHome locale="de" />; }
+import InvestorHome, { investorMetadata } from "@/components/InvestorHome";
+export const metadata = investorMetadata("de");
+export default function Page() { return <InvestorHome locale="de" />; }
