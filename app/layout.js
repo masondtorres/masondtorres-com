@@ -75,7 +75,6 @@ export default function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
-        <a className="skip-link" href="#main-content">Skip to main content</a>
         <SiteHeader />
         <main id="main-content">{children}</main>
         <SiteFooter />
