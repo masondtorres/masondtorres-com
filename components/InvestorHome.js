@@ -40,7 +40,7 @@ export default function InvestorHome({locale}) {
           <p className="eyebrow">{kicker}</p>
           <h1>{headline}</h1><p className="property-lead">{intro}</p>
           <div className="actions">
-            <a className="button button-primary" href="#contact">{d.mail}<span aria-hidden="true">↗</span></a>
+            <a className="button button-primary" href="#contact">{d.mail}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></a>
             <a className="text-link" href="#criteria">{d.nav[0]} <span aria-hidden="true">↓</span></a>
           </div>
         </div>
@@ -68,7 +68,7 @@ export default function InvestorHome({locale}) {
     </div></section>
     <section id="contact" className="section shell"><div className="investor-contact property-contact">
       <p className="eyebrow">03 · {d.nav[2]}</p><h2>{d.contactTitle}</h2><p className="lead compact">{d.contact}</p>
-      <div className="actions"><a className="button button-primary" href={mail}>{d.mail}<span aria-hidden="true">↗</span></a></div><p className="property-email"><a href={mail}>{contact}</a></p>
+      <div className="actions"><a className="button button-primary" href={mail}>{d.mail}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></a></div><p className="property-email"><a href={mail}>{contact}</a></p>
       <p className="investor-note">{d.direct}</p>
     </div></section>
     <section id="publishing" className="section section-contrast investor-publishing"><div className="shell">
