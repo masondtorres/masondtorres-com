@@ -3,13 +3,12 @@ import { investorCopy } from "@/lib/investor-copy";
 import { hrefs, languages, languageTags } from "@/lib/locales";
 
 const base = "https://masondtorres.com";
-const courthouseSource = "https://commons.wikimedia.org/wiki/File:Sevier_County_Courthouse_with_flag_of_the_United_States_-_1.jpg";
 const homeCopy = {
-  en: ["East Tennessee real estate", "Small rental properties. East Tennessee.", "I’m Mason Torres. I look at duplexes and other two- to four-unit rentals around Sevierville. If you have a property in mind, send me the address and asking price.", "Sevier County Courthouse, downtown Sevierville", "Photo: Roc0ast3r", "The property brief"],
-  es: ["Bienes raíces en el este de Tennessee", "Pequeñas propiedades de alquiler en el este de Tennessee.", "Soy Mason Torres. Busco dúplex y otros inmuebles de dos a cuatro unidades cerca de Sevierville. Si tienes una propiedad en mente, envíame la dirección y el precio de venta.", "Palacio de justicia del condado de Sevier, en el centro de Sevierville", "Foto: Roc0ast3r", "Criterios de búsqueda"],
-  de: ["Immobilien in Ost-Tennessee", "Kleine Mietobjekte in Ost-Tennessee.", "Ich bin Mason Torres. Ich suche rund um Sevierville nach Zweifamilienhäusern und anderen Mietobjekten mit zwei bis vier Einheiten. Wenn Sie ein Objekt im Sinn haben, schicken Sie mir die Adresse und den Angebotspreis.", "Gerichtsgebäude von Sevier County in der Innenstadt von Sevierville", "Foto: Roc0ast3r", "Suchkriterien"],
-  "pt-br": ["Imóveis no leste do Tennessee", "Pequenos imóveis para locação no leste do Tennessee.", "Sou Mason Torres. Procuro dúplex e outros imóveis de duas a quatro unidades para locação na região de Sevierville. Se tiver um imóvel em mente, envie o endereço e o preço pedido.", "Tribunal do condado de Sevier, no centro de Sevierville", "Foto: Roc0ast3r", "Critérios de busca"],
-  fr: ["Immobilier dans l’est du Tennessee", "Petits immeubles locatifs dans l’est du Tennessee.", "Je suis Mason Torres. Je recherche des duplex et d’autres immeubles locatifs de deux à quatre logements autour de Sevierville. Si vous avez un bien en tête, envoyez-moi son adresse et son prix de vente.", "Palais de justice du comté de Sevier, au centre de Sevierville", "Photo : Roc0ast3r", "Critères de recherche"],
+  en: ["Sevierville, Tennessee", "I look for duplexes in East Tennessee.", "I’m Mason Torres. I’m looking for duplexes and other two- to four-unit rentals around Sevierville. If you know of one, send me the address and asking price.", "Duplex elevation study", "Illustration, not a listing", "What fits", "Send a property"],
+  es: ["Sevierville, Tennessee", "Busco dúplex en el este de Tennessee.", "Soy Mason Torres. Busco dúplex y otros inmuebles de dos a cuatro unidades cerca de Sevierville. Si conoces alguno, envíame la dirección y el precio de venta.", "Alzado de un dúplex", "Ilustración, no es un anuncio", "Qué busco", "Envíame una propiedad"],
+  de: ["Sevierville, Tennessee", "Ich suche Zweifamilienhäuser in Ost-Tennessee.", "Ich bin Mason Torres. Rund um Sevierville suche ich Zweifamilienhäuser und andere Mietobjekte mit zwei bis vier Einheiten. Wenn Sie ein Objekt kennen, schicken Sie mir die Adresse und den Angebotspreis.", "Ansicht eines Zweifamilienhauses", "Illustration, kein Inserat", "Meine Kriterien", "Objekt vorschlagen"],
+  "pt-br": ["Sevierville, Tennessee", "Procuro dúplex no leste do Tennessee.", "Sou Mason Torres. Procuro dúplex e outros imóveis de duas a quatro unidades na região de Sevierville. Se souber de algum, envie o endereço e o preço pedido.", "Fachada de um dúplex", "Ilustração, não é um anúncio", "O que procuro", "Indique um imóvel"],
+  fr: ["Sevierville, Tennessee", "Je cherche des duplex dans l’est du Tennessee.", "Je suis Mason Torres. Je cherche des duplex et d’autres biens locatifs de deux à quatre logements autour de Sevierville. Si vous en connaissez un, envoyez-moi son adresse et son prix de vente.", "Élévation d’un duplex", "Illustration, pas une annonce", "Mes critères", "Proposer un bien"],
 };
 const contact = "masondtorres@duck.com";
 const mail = "mailto:" + contact + "?subject=East%20Tennessee%20property%20opportunity";
@@ -27,7 +26,7 @@ export function investorMetadata(locale) {
 
 export default function InvestorHome({locale}) {
   const d = investorCopy[locale];
-  const [kicker, headline, intro, photo, credit, brief] = homeCopy[locale];
+  const [kicker, headline, intro, drawing, disclaimer, brief, action] = homeCopy[locale];
   const url = new URL(hrefs[locale],base).href;
   const graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#page",url,
     name:d.title,description:d.description,inLanguage:languageTags[locale],
@@ -40,17 +39,41 @@ export default function InvestorHome({locale}) {
           <p className="eyebrow">{kicker}</p>
           <h1>{headline}</h1><p className="property-lead">{intro}</p>
           <div className="actions">
-            <a className="button button-primary" href="#contact">{d.mail}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></a>
+            <a className="button button-primary" href="#contact">{action}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.5" aria-hidden="true"><path d="M3 13 13 3M6 3h7v7" /></svg></a>
             <a className="text-link" href="#criteria">{d.nav[0]} <span aria-hidden="true">↓</span></a>
           </div>
         </div>
-        <figure className="property-landmark">
-          {/* The photo documents the area, not a property being offered or held. */}
-          <img src="/investor/sevier-courthouse-640.webp"
-            srcSet="/investor/sevier-courthouse-640.webp 640w, /investor/sevier-courthouse-1280.webp 1280w"
-            sizes="(max-width: 760px) calc(100vw - 32px), (max-width: 1150px) 45vw, 540px"
-            width="1280" height="853" alt={photo} fetchPriority="high" />
-          <figcaption><span>{photo}</span><a href={courthouseSource}>{credit}</a></figcaption>
+        <figure className="property-elevation">
+          <div className="elevation-head"><span>{drawing}</span><span aria-hidden="true">01 / A–A</span></div>
+          <svg viewBox="0 0 540 295" className="elevation-drawing" aria-hidden="true" focusable="false">
+            <defs>
+              <pattern id="elevation-grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#9cb7b3" opacity=".23"/></pattern>
+              <pattern id="elevation-siding" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M0 6.5H6" stroke="#adc4bf" opacity=".38"/></pattern>
+            </defs>
+            <rect width="540" height="295" fill="url(#elevation-grid)"/>
+            <g fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
+              <path d="M36 239H504M36 244H504M66 207V239M477 207V239" opacity=".64"/>
+              <path d="M79 129H461V235H79z" fill="#263b3b"/>
+              <path d="M79 129H461V235H79z" fill="url(#elevation-siding)" stroke="none"/>
+              <path d="M65 129 270 59 475 129z" fill="#1e3030"/>
+              <path d="M66 129 270 68 474 129M79 235H461M79 225H461" opacity=".48"/>
+              <path d="M74 129h392M96 140h348M270 133v102" opacity=".7"/>
+              <path d="M97 236v4h346v-4M188 233v6h54v-6m57 0v6h54v-6"/>
+              <g fill="#436463">
+                <path d="M111 153h64v53h-64zM366 153h64v53h-64z"/>
+                <path d="M121 159h44v41h-44zM376 159h44v41h-44z"/>
+                <path d="M143 159v41m255-41v41M121 180h44m211 0h44"/>
+              </g>
+              <g fill="#a65c40">
+                <path d="M193 163h46v70h-46zM302 163h46v70h-46z"/>
+                <path d="M202 172h28v24h-28zM311 172h28v24h-28z" fill="#233536"/>
+              </g>
+              <path d="M225 208h5m81 0h5M183 161h65l-11-13h-43zM292 161h65l-11-13h-43z" fill="#405b58"/>
+              <path d="M79 250v24m382-24v24M79 266h382M79 266l8-4m-8 4 8 4m374-4-8-4m8 4-8 4" opacity=".58"/>
+              <path d="M270 48v-17m-10 9h20M42 126h22m-11-8v16m425-8h22m-11-8v16" opacity=".48"/>
+            </g>
+          </svg>
+          <figcaption><span>{disclaimer}</span><span aria-hidden="true">SEVIERVILLE, TN</span></figcaption>
         </figure>
       </div>
     </section>

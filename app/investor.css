@@ -71,7 +71,7 @@
   .investor-home .investor-brief-type {font-size:clamp(3.5rem,13vw,6rem)}
 }
 
-/* Investor home: an editorial introduction and an actual East Tennessee landmark. */
+/* Investor home layout. */
 .investor-home {background:#faf8f3;color:#222820}
 .property-hero {background:#faf8f3;border-bottom:1px solid #d7d3c8;padding:clamp(34px,5.4vw,80px) 0 clamp(26px,4.5vw,62px)}
 .property-hero-grid {display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5.5vw,82px);align-items:center}
@@ -84,10 +84,6 @@
 .property-intro .button,.property-contact .button {gap:12px;padding-inline:16px;background:#19372b;border-color:#19372b;border-radius:2px}
 .property-intro .text-link {font-size:.91rem;text-decoration-thickness:1px;text-underline-offset:3px}
 .property-intro .text-link span {margin-inline-start:5px}
-.property-landmark {margin:0;min-width:0}
-.property-landmark img {width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:#d0d1c4}
-.property-landmark figcaption {display:flex;justify-content:space-between;gap:4px 16px;flex-wrap:wrap;margin-top:11px;color:#50594e;font-size:.75rem}
-.property-landmark figcaption a {text-underline-offset:.16em;white-space:nowrap;color:inherit}
 .property-criteria {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,5vw,80px)}
 .property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#182b23;font:400 clamp(2rem,3.8vw,3.45rem)/1.06 Georgia,serif;letter-spacing:-.035em}
 .property-criteria .lead {margin-top:15px;max-width:34ch}
@@ -104,7 +100,6 @@
   .property-hero-grid,.property-criteria {grid-template-columns:1fr}
   .property-intro {padding:0}
   .property-intro h1 {font-size:clamp(2.65rem,8.8vw,4.6rem)}
-  .property-landmark img {aspect-ratio:16/10}
 }
 @media(max-width:400px) {
   .property-criteria dl>div {grid-template-columns:1fr;gap:3px}
@@ -112,4 +107,32 @@
 @media(max-width:450px) {
   .site-header .language-inner {flex-wrap:nowrap;gap:4px}
   .site-header .language-inner > span {display:none}
+}
+
+/* Mason Torres investor home: warm paper, ink and a purpose-built elevation. */
+.investor-home {background:#f8f5ee;color:#172729}
+.property-hero {padding:clamp(38px,6.7vw,100px) 0;background:#f8f5ee;border-color:#d8d0c2}
+.property-hero-grid {grid-template-columns:minmax(0,1fr) minmax(0,.91fr);gap:clamp(26px,5vw,76px)}
+.property-intro .eyebrow {color:#994426;letter-spacing:.18em;font-size:.74rem}
+.property-intro h1 {max-width:14ch;color:#18292b;font-size:clamp(2.85rem,5.2vw,5.15rem);letter-spacing:-.055em;line-height:1.03;text-wrap:initial;overflow-wrap:break-word;hyphens:auto}
+.property-lead {max-width:40ch;color:#374744}
+.property-intro .button-primary,.property-contact .button-primary {background:#9f4027;border-color:#9f4027;color:#fff7ed}
+.property-intro .button-primary:hover,.property-contact .button-primary:hover {background:#7f2f1a;border-color:#7f2f1a}
+.property-elevation {margin:0;padding:clamp(12px,2.75vw,30px);min-width:0;background:#1b2e2f;color:#dfe8dd;box-shadow:7px 7px 0 #ded6c8}
+.elevation-head,.property-elevation figcaption {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;color:#dbe6dd;font-size:clamp(.7rem,1.25vw,.85rem);letter-spacing:.065em}
+.elevation-head {padding-bottom:12px;border-bottom:1px solid #536e68;font-weight:650}
+.elevation-head span:last-child,.property-elevation figcaption span:last-child {color:#efb69c;font-variant-numeric:tabular-nums}
+.property-elevation figcaption {border-top:1px solid #536e68;padding-top:12px}
+.elevation-drawing {display:block;width:100%;height:auto;color:#dce5d9}
+.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#18292b}
+.investor-home .section-contrast {background:#eae8df}
+.investor-home .property-contact {background:#eee6d8;border-color:#d8cabb}
+@media(max-width:850px) {
+ .property-hero-grid {gap:25px}
+ .property-intro h1 {font-size:clamp(2.35rem,5.8vw,4rem)}
+}
+@media(max-width:680px) {
+ .property-hero-grid {grid-template-columns:1fr}
+ .property-intro h1 {font-size:clamp(2.45rem,8.5vw,3.9rem)}
+ .property-elevation {max-width:540px;box-shadow:4px 4px 0 #ded6c8}
 }
