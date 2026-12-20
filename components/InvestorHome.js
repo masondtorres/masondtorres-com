@@ -1,3 +1,4 @@
+import { guideLabels, guideHref } from "@/lib/duplex-routing";
 import { investorCopy } from "@/lib/investor-copy";
 import { hrefs, languages, languageTags } from "@/lib/locales";
 
@@ -28,11 +29,14 @@ export default function InvestorHome({locale}) {
       <div className="shell investor-hero-grid">
         <div>
           <p className="eyebrow">{d.eyebrow}</p><h1>{d.heading}</h1><p className="lead">{d.lead}</p>
-          <div className="actions"><a className="button button-primary" href="#contact">{d.mail}</a><a className="button button-secondary" href="#criteria">{d.nav[0]}</a></div>
+          <div className="actions"><a className="button button-primary" href="#contact">{d.mail}</a><a className="button button-secondary" href={guideHref(locale)}>{guideLabels[locale]}</a></div>
         </div>
         <aside className="investor-brief" aria-label={d.criteriaTitle}>
           <p className="eyebrow">{d.pill}</p>
-          <ul>{d.criteria.map(([title,text]) => <li key={title}><strong>{title}</strong><p>{text}</p></li>)}</ul>
+          <div className="investor-brief-type" aria-hidden="true">2<span>–</span>4</div>
+          <p className="investor-brief-focus"><strong>{d.criteria[1][0]}</strong></p>
+          <p className="investor-brief-copy">{d.criteria[1][1]}</p>
+          <a className="text-link" href="#criteria">{d.nav[0]} <span aria-hidden="true">↓</span></a>
         </aside>
       </div>
     </section>
@@ -43,7 +47,7 @@ export default function InvestorHome({locale}) {
     </section>
     <section id="evaluation" className="section section-contrast"><div className="shell investor-evaluate">
       <div><p className="eyebrow">02 · {d.nav[1]}</p><h2>{d.reviewTitle}</h2></div>
-      <ol>{d.review.map(step => <li key={step}>{step}</li>)}</ol>
+      <div><ol>{d.review.map(step => <li key={step}>{step}</li>)}</ol><div className="actions"><a className="button button-secondary" href={guideHref(locale)}>{guideLabels[locale]}</a></div></div>
     </div></section>
     <section id="contact" className="section shell"><div className="investor-contact">
       <p className="eyebrow">03 · {d.nav[2]}</p><h2>{d.contactTitle}</h2><p className="lead compact">{d.contact}</p>
