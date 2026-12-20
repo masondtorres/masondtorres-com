@@ -109,3 +109,7 @@
 @media(max-width:400px) {
   .property-criteria dl>div {grid-template-columns:1fr;gap:3px}
 }
+@media(max-width:450px) {
+  .site-header .language-inner {flex-wrap:nowrap;gap:4px}
+  .site-header .language-inner > span {display:none}
+}
