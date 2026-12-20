@@ -71,68 +71,52 @@
   .investor-home .investor-brief-type {font-size:clamp(3.5rem,13vw,6rem)}
 }
 
-/* Investor home layout. */
-.investor-home {background:#faf8f3;color:#222820}
-.property-hero {background:#faf8f3;border-bottom:1px solid #d7d3c8;padding:clamp(34px,5.4vw,80px) 0 clamp(26px,4.5vw,62px)}
-.property-hero-grid {display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5.5vw,82px);align-items:center}
-.property-intro {min-width:0;padding-bottom:16px}
-.property-intro .eyebrow,.property-criteria .eyebrow {color:#695034;letter-spacing:.14em}
-.property-intro .eyebrow {margin-bottom:20px}
-.property-intro h1 {max-width:15ch;color:#182b23;font:400 clamp(2.7rem,5.5vw,5.05rem)/.99 Georgia,serif;letter-spacing:-.047em;overflow-wrap:anywhere;text-wrap:balance}
-.property-lead {margin:22px 0 0;max-width:43ch;color:#4c564d;line-height:1.65;font-size:clamp(1.01rem,1.4vw,1.17rem)}
-.investor-home .property-intro .actions {gap:10px 22px;margin-top:25px}
-.property-intro .button,.property-contact .button {gap:12px;padding-inline:16px;background:#19372b;border-color:#19372b;border-radius:2px}
-.property-intro .text-link {font-size:.91rem;text-decoration-thickness:1px;text-underline-offset:3px}
-.property-intro .text-link span {margin-inline-start:5px}
-.property-criteria {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,5vw,80px)}
-.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#182b23;font:400 clamp(2rem,3.8vw,3.45rem)/1.06 Georgia,serif;letter-spacing:-.035em}
-.property-criteria .lead {margin-top:15px;max-width:34ch}
-.property-criteria dl {margin:0;border-top:1px solid #d2cdbf}
-.property-criteria dl>div {display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:12px;padding:16px 0;border-bottom:1px solid #d2cdbf}
-.property-criteria dt {font-weight:700;color:#26382c}
-.property-criteria dd {margin:0;color:#4c564d}
-.investor-home .investor-evaluate ol {gap:16px;max-width:56ch}
-.investor-home .section-contrast {background:#efede4}
-.investor-home .property-contact {border-color:#d7d3c8;border-radius:0;background:#f4efe4;padding:clamp(22px,5vw,58px)}
-.property-email {margin:10px 0 0;font-size:.92rem;color:#43584a}
-.property-email a {text-underline-offset:3px}
-@media (max-width:760px) {
-  .property-hero-grid,.property-criteria {grid-template-columns:1fr}
-  .property-intro {padding:0}
-  .property-intro h1 {font-size:clamp(2.65rem,8.8vw,4.6rem)}
+/* Investor homepage. A direct, deliberately simple intake rather than a sales brochure. */
+.acquisition-home {--ink:#111d29;--cream:#faf6ed;--linen:#f1ece1;--copper:#d5ab7b;background:var(--cream);color:var(--ink)}
+.acquisition-hero {background:var(--ink);color:var(--cream);padding-block:clamp(34px,7vw,100px)}
+.acquisition-grid {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:clamp(28px,6vw,86px)}
+.acquisition-intro {min-width:0}
+.acquisition-place {display:flex;align-items:center;gap:11px;color:#f0c89a;font-size:.78rem;font-weight:680;letter-spacing:.13em;text-transform:uppercase;margin:0 0 22px}
+.acquisition-place span {width:7px;height:7px;background:#e6b478;border-radius:100%;flex:none}
+.acquisition-intro h1 {font:400 clamp(3.3rem,7.3vw,7.65rem)/.91 Georgia,serif;letter-spacing:-.06em;color:var(--cream);margin:0;max-width:11ch;hyphens:auto;overflow-wrap:break-word}
+.acquisition-home:is(:lang(de)) .acquisition-intro h1 {font-size:clamp(2.7rem,5vw,5.3rem);max-width:16ch}
+.acquisition-lead {max-width:41ch;margin:26px 0;color:#e2e7e9;font-size:clamp(1.03rem,1.5vw,1.23rem);line-height:1.6}
+.acquisition-facts {list-style:none;margin:0;padding:14px 0;display:flex;gap:8px 18px;flex-wrap:wrap;border-top:1px solid #53616d;max-width:40rem}
+.acquisition-facts li {font-size:.9rem;color:#e4e8eb}
+.acquisition-facts li::before {content:"";display:inline-block;width:5px;height:5px;margin-inline-end:9px;margin-bottom:3px;background:var(--copper)}
+.acquisition-criteria-link {display:inline-flex;gap:7px;align-items:center;min-height:44px;color:#f0c89a;text-underline-offset:4px}
+.deal-panel {background:var(--cream);color:var(--ink);padding:clamp(19px,3.1vw,36px);border-top:4px solid var(--copper);min-width:0;scroll-margin-top:12px}
+.deal-panel h2,.acquisition-home section h2:not(#deal-panel-title) {font:400 clamp(1.8rem,3vw,3.1rem)/1.05 Georgia,serif;letter-spacing:-.033em;color:var(--ink);margin:0}
+.deal-panel-lead {font-size:.95rem;line-height:1.45;margin:10px 0 18px;color:#36444c}
+.deal-panel label {display:block;font-size:.88rem;font-weight:700;margin-bottom:4px}
+.deal-panel small {font-size:.75rem;color:#4d555b;font-weight:400}
+.deal-panel input,.deal-panel select {width:100%;display:block;min-width:0;height:46px;padding:5px 9px;border:1px solid #8e918d;border-radius:0;background:#fffdf8;color:var(--ink);font:inherit}
+.deal-fields {display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);align-items:end;gap:10px;margin-top:11px}
+.deal-submit {display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;width:100%;margin-top:14px;padding:8px 12px;border:0;border-radius:0;background:#152639;color:#fff;font:inherit;font-weight:700;text-align:start;cursor:pointer}
+.deal-submit:hover {background:#304965}
+.deal-privacy {margin:9px 0 0;color:#46515a;font-size:.83rem}
+.deal-email {display:inline-flex;align-items:center;min-height:44px;margin-top:2px;color:#1c3856;text-underline-offset:3px;overflow-wrap:anywhere}
+.acquisition-home :focus-visible {outline:3px solid #a5622c;outline-offset:3px}
+.acquisition-hero .acquisition-criteria-link:focus-visible {outline-color:#f0c89a}
+.property-criteria {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(18px,5vw,75px)}
+.property-criteria .lead {max-width:34ch}
+.property-criteria .eyebrow {color:#715137}
+.property-criteria dl {margin:0;border-top:1px solid #c7bfae}
+.property-criteria dl>div {display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:12px;padding:14px 0;border-bottom:1px solid #c7bfae}
+.property-criteria dt {font-weight:700}
+.property-criteria dd {margin:0;color:#37444a}
+.acquisition-home .section-contrast {background:var(--linen)}
+@media(max-width:760px) {
+ .acquisition-grid,.property-criteria {grid-template-columns:1fr}
+ .acquisition-intro h1 {font-size:clamp(3.05rem,11vw,5.8rem)}
+ .acquisition-place {margin-bottom:14px}
+ .acquisition-lead {margin:18px 0}
+ .deal-panel {max-width:540px;width:100%}
 }
 @media(max-width:400px) {
-  .property-criteria dl>div {grid-template-columns:1fr;gap:3px}
+ .property-criteria dl>div {grid-template-columns:1fr;gap:3px}
+ .site-header .language-inner {flex-wrap:nowrap;gap:4px}
+ .site-header .language-inner > span {display:none}
 }
-@media(max-width:450px) {
-  .site-header .language-inner {flex-wrap:nowrap;gap:4px}
-  .site-header .language-inner > span {display:none}
-}
-
-/* Mason Torres investor home: warm paper, ink and a purpose-built elevation. */
-.investor-home {background:#f8f5ee;color:#172729}
-.property-hero {padding:clamp(38px,6.7vw,100px) 0;background:#f8f5ee;border-color:#d8d0c2}
-.property-hero-grid {grid-template-columns:minmax(0,1fr) minmax(0,.91fr);gap:clamp(26px,5vw,76px)}
-.property-intro .eyebrow {color:#994426;letter-spacing:.18em;font-size:.74rem}
-.property-intro h1 {max-width:14ch;color:#18292b;font-size:clamp(2.85rem,5.2vw,5.15rem);letter-spacing:-.055em;line-height:1.03;text-wrap:initial;overflow-wrap:break-word;hyphens:auto}
-.property-lead {max-width:40ch;color:#374744}
-.property-intro .button-primary,.property-contact .button-primary {background:#9f4027;border-color:#9f4027;color:#fff7ed}
-.property-intro .button-primary:hover,.property-contact .button-primary:hover {background:#7f2f1a;border-color:#7f2f1a}
-.property-elevation {margin:0;padding:clamp(12px,2.75vw,30px);min-width:0;background:#1b2e2f;color:#dfe8dd;box-shadow:7px 7px 0 #ded6c8}
-.elevation-head,.property-elevation figcaption {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;color:#dbe6dd;font-size:clamp(.7rem,1.25vw,.85rem);letter-spacing:.065em}
-.elevation-head {padding-bottom:12px;border-bottom:1px solid #536e68;font-weight:650}
-.elevation-head span:last-child,.property-elevation figcaption span:last-child {color:#efb69c;font-variant-numeric:tabular-nums}
-.property-elevation figcaption {border-top:1px solid #536e68;padding-top:12px}
-.elevation-drawing {display:block;width:100%;height:auto;color:#dce5d9}
-.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#18292b}
-.investor-home .section-contrast {background:#eae8df}
-.investor-home .property-contact {background:#eee6d8;border-color:#d8cabb}
-@media(max-width:850px) {
- .property-hero-grid {gap:25px}
- .property-intro h1 {font-size:clamp(2.35rem,5.8vw,4rem)}
-}
-@media(max-width:680px) {
- .property-hero-grid {grid-template-columns:1fr}
- .property-intro h1 {font-size:clamp(2.45rem,8.5vw,3.9rem)}
- .property-elevation {max-width:540px;box-shadow:4px 4px 0 #ded6c8}
-}
+.deal-panel fieldset {border:0;padding:0;margin:0;min-width:0}
+.deal-panel fieldset[disabled] .deal-submit {cursor:default}
