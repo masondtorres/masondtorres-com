@@ -1,11 +1,17 @@
 "use client";
+import "./header-controls.css";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { locales, languageTags, hrefs, localeForPath } from "@/lib/locales";
 import { guideLabels, guideHref, guideSlug } from "@/lib/duplex-routing";
 import { investorCopy } from "@/lib/investor-copy";
 const sections = ["criteria","evaluation","contact","publishing"];
-const pills = {en:"EN",es:"ES",de:"DE","pt-br":"PT-BR",fr:"FR"};
+const closeOnEscape = event => {
+  if (event.key !== "Escape" || !event.currentTarget.open) return;
+  event.preventDefault();
+  event.currentTarget.open = false;
+  event.currentTarget.querySelector("summary")?.focus();
+};
 
 export function SiteHeader() {
   const path = usePathname() || "/";
@@ -25,12 +31,13 @@ export function SiteHeader() {
     <a className="skip-link" href="#main-content">{ui.skip}</a>
     <div className="shell header-inner"><Link className="brand" href={hrefs[locale]}>Mason Torres</Link>
       <nav className="nav-desktop" aria-label={ui.primary}>{menu()}</nav>
-      <details className="nav-menu"><summary>{ui.menu}</summary><nav aria-label={ui.primary}>{menu()}</nav></details>
+      <details className="nav-menu" onKeyDown={closeOnEscape}><summary>{ui.menu}</summary><nav aria-label={ui.primary}>{menu()}</nav></details>
     </div>
-    <div className="language-strip"><nav className="shell language-inner" aria-label={ui.language}>
-      <span>{ui.language}</span>
-      {Object.entries(pills).map(([id, label]) => <Link href={isGuide ? guideHref(id) : hrefs[id]} lang={languageTags[id]} hrefLang={languageTags[id]}
-        aria-label={locales[id].endonym} aria-current={locale === id ? "true" : undefined} key={id}>{label}</Link>)}
-    </nav></div>
+    <div className="shell language-controls"><details className="language-menu" onKeyDown={closeOnEscape}>
+      <summary>{ui.language}<span aria-hidden="true">⌄</span></summary>
+      <nav aria-label={ui.language}>
+        {Object.keys(locales).map(id => <Link href={isGuide ? guideHref(id) : hrefs[id]} lang={languageTags[id]} hrefLang={languageTags[id]} aria-current={locale === id ? "page" : undefined} key={id} onClick={event => event.currentTarget.closest("details")?.removeAttribute("open")}>{locales[id].endonym}</Link>)}
+      </nav>
+    </details></div>
   </header>;
 }
