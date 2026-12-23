@@ -40,9 +40,36 @@ const screening = {
   }
 };
 
+const copyFallback = {
+  "en": {
+    "note": "If the email app does not open, copy this template into your email.",
+    "label": "Property lead template"
+  },
+  "es": {
+    "note": "Si no se abre la aplicación de correo, copia esta plantilla en un correo.",
+    "label": "Plantilla para compartir un inmueble"
+  },
+  "de": {
+    "note": "Falls sich das E-Mail-Programm nicht öffnet, kopieren Sie diese Vorlage in eine E-Mail.",
+    "label": "Vorlage für ein Immobilienangebot"
+  },
+  "pt-br": {
+    "note": "Se o aplicativo de e-mail não abrir, copie este modelo para o seu e-mail.",
+    "label": "Modelo para indicar imóvel"
+  },
+  "fr": {
+    "note": "Si votre messagerie ne s’ouvre pas, copiez ce modèle dans votre e-mail.",
+    "label": "Modèle de proposition de bien"
+  }
+};
+
+function propertyTemplate(locale) {
+  return screening[locale].fields.map(label => label + " : ").join("\r\n\r\n");
+}
+
 function propertyMail(locale) {
   const d = screening[locale];
-  const body = d.fields.map(label => label + " : ").join("\r\n\r\n");
+  const body = propertyTemplate(locale);
   return "mailto:masondtorres@duck.com?subject=" + encodeURIComponent(d.subject) + "&body=" + encodeURIComponent(body);
 }
 
@@ -83,6 +110,11 @@ export default function DuplexGuide({locale}) {
       <ul>{c.fields.map(label => <li key={label}>{label}</li>)}</ul>
       <div className="actions"><a className="button button-primary" href={propertyMail(locale)}>{c.draft}</a></div>
       <p>{c.draftNote} <a href="mailto:masondtorres@duck.com">masondtorres@duck.com</a></p>
+      <details>
+        <summary style={{minHeight:"44px",cursor:"pointer"}}>{copyFallback[locale].note}</summary>
+        <label htmlFor="property-template">{copyFallback[locale].label}</label>
+        <textarea id="property-template" readOnly rows={12} defaultValue={propertyTemplate(locale)} style={{display:"block",width:"100%",maxWidth:"40rem",font:"inherit",padding:".7rem",boxSizing:"border-box"}} />
+      </details>
       <p className="investor-note">{d.note}</p>
     </div></section>
   </article>;
