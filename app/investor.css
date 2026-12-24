@@ -1,9 +1,9 @@
 
 .investor-home section[id] {scroll-margin-top:18px}
-.investor-hero {background:linear-gradient(125deg,#fff 0%,#eef3eb 100%)}
+.investor-hero {background:linear-gradient(125deg,#fff 0%,#f1f5fa 100%)}
 .investor-hero-grid {display:grid;grid-template-columns:minmax(0,1.3fr) minmax(250px,.7fr);gap:clamp(24px,5vw,76px);align-items:center}
 .investor-hero h1 {font-size:clamp(2.3rem,6vw,4.7rem);overflow-wrap:break-word}
-.investor-brief {border:1px solid #ccd9cf;border-radius:8px;background:#fcfefa;padding:clamp(18px,3vw,34px);box-shadow:0 12px 32px #18372212}
+.investor-brief {border:1px solid #d7e0ee;border-radius:8px;background:#ffffff;padding:clamp(18px,3vw,34px);box-shadow:0 12px 32px #14243d12}
 .investor-brief ul {list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .investor-brief li + li {border-top:1px solid var(--line);padding-top:10px}
 .investor-brief p:not(.eyebrow),.investor-cards p {margin:4px 0 0;color:var(--muted)}
@@ -39,29 +39,29 @@
 
 /* Editorial property brief. Restrained color, native type, no font or image downloads. */
 .investor-home .investor-hero {
-  color:#f9f6ee;
-  background:#132922;
-  background-image:radial-gradient(ellipse at 85% 8%,#234136,transparent 65%);
-  border-bottom:1px solid #a68856;
+  color:#ffffff;
+  background:#14243d;
+  background-image:radial-gradient(ellipse at 85% 8%,#244675,transparent 65%);
+  border-bottom:1px solid #63758f;
 }
-.investor-home .investor-hero h1 {font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.02;letter-spacing:-.036em;color:#fffaf1}
-.investor-home .investor-hero .lead {color:#e0e8df}
-.investor-home .investor-hero .eyebrow {color:#e7c995;letter-spacing:.13em}
-.investor-home .investor-hero .button-primary {background:#e5ca9c;color:#172720;border-color:#e5ca9c}
-.investor-home .investor-hero .button-primary:hover {background:#f3deb5}
-.investor-home .investor-hero .button-secondary {background:transparent;color:#fffaf1;border-color:#9daf9e}
-.investor-home .investor-hero .button-secondary:hover {background:#29473a}
-.investor-home .investor-hero .text-link {color:#f1d8ab}
-.investor-home .investor-hero a:focus-visible {outline:3px solid #f0cc8b;outline-offset:4px}
+.investor-home .investor-hero h1 {font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.02;letter-spacing:-.036em;color:#ffffff}
+.investor-home .investor-hero .lead {color:#ebf2ff}
+.investor-home .investor-hero .eyebrow {color:#c5d6f0;letter-spacing:.13em}
+.investor-home .investor-hero .button-primary {background:#174fba;color:#ffffff;border-color:#174fba}
+.investor-home .investor-hero .button-primary:hover {background:#143b88}
+.investor-home .investor-hero .button-secondary {background:transparent;color:#ffffff;border-color:#c5d6f0}
+.investor-home .investor-hero .button-secondary:hover {background:#244675}
+.investor-home .investor-hero .text-link {color:#c5d6f0}
+.investor-home .investor-hero a:focus-visible {outline:3px solid #c5d6f0;outline-offset:4px}
 .investor-home .investor-brief {
-  background:#1c352b;border:1px solid #658271;border-radius:2px;box-shadow:none;
+  background:#14243d;border:1px solid #63758f;border-radius:2px;box-shadow:none;
   padding:clamp(22px,3.5vw,44px)
 }
-.investor-home .investor-brief-type {font:400 clamp(4rem,9vw,9rem)/.97 Georgia,serif;letter-spacing:-.065em;color:#f9f6ee;margin:1rem 0}
-.investor-home .investor-brief-type span {color:#ddb679}
-.investor-home .investor-brief .investor-brief-focus {color:#fffaf1;font-size:1.18rem;margin-bottom:.5rem}
-.investor-home .investor-brief .investor-brief-copy {color:#dde7de;margin-bottom:1rem;font-size:1rem}
-.investor-checklist-hero-inner {border-inline-start:1px solid #7f785e;padding-inline-start:clamp(18px,4vw,48px)}
+.investor-home .investor-brief-type {font:400 clamp(4rem,9vw,9rem)/.97 Georgia,serif;letter-spacing:-.065em;color:#ffffff;margin:1rem 0}
+.investor-home .investor-brief-type span {color:#c5d6f0}
+.investor-home .investor-brief .investor-brief-focus {color:#ffffff;font-size:1.18rem;margin-bottom:.5rem}
+.investor-home .investor-brief .investor-brief-copy {color:#ebf2ff;margin-bottom:1rem;font-size:1rem}
+.investor-checklist-hero-inner {border-inline-start:1px solid #63758f;padding-inline-start:clamp(18px,4vw,48px)}
 .investor-checklist .investor-contact {border-radius:2px}
 .investor-steps li {padding-bottom:1.15rem;border-bottom:1px solid var(--line)}
 .investor-steps li:last-child {border:none;padding-bottom:0;margin-bottom:0}
@@ -72,29 +72,29 @@
 }
 
 /* Investor home layout. */
-.investor-home {background:#faf8f3;color:#222820}
-.property-hero {background:#faf8f3;border-bottom:1px solid #d7d3c8;padding:clamp(34px,5.4vw,80px) 0 clamp(26px,4.5vw,62px)}
+.investor-home {background:#ffffff;color:#14243d}
+.property-hero {background:#ffffff;border-bottom:1px solid #d7e0ee;padding:clamp(34px,5.4vw,80px) 0 clamp(26px,4.5vw,62px)}
 .property-hero-grid {display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5.5vw,82px);align-items:center}
 .property-intro {min-width:0;padding-bottom:16px}
-.property-intro .eyebrow,.property-criteria .eyebrow {color:#695034;letter-spacing:.14em}
+.property-intro .eyebrow,.property-criteria .eyebrow {color:#285690;letter-spacing:.14em}
 .property-intro .eyebrow {margin-bottom:20px}
-.property-intro h1 {max-width:15ch;color:#182b23;font:400 clamp(2.7rem,5.5vw,5.05rem)/.99 Georgia,serif;letter-spacing:-.047em;overflow-wrap:anywhere;text-wrap:balance}
-.property-lead {margin:22px 0 0;max-width:43ch;color:#4c564d;line-height:1.65;font-size:clamp(1.01rem,1.4vw,1.17rem)}
+.property-intro h1 {max-width:15ch;color:#14243d;font:400 clamp(2.7rem,5.5vw,5.05rem)/.99 Georgia,serif;letter-spacing:-.047em;overflow-wrap:anywhere;text-wrap:balance}
+.property-lead {margin:22px 0 0;max-width:43ch;color:#44536a;line-height:1.65;font-size:clamp(1.01rem,1.4vw,1.17rem)}
 .investor-home .property-intro .actions {gap:10px 22px;margin-top:25px}
-.property-intro .button,.property-contact .button {gap:12px;padding-inline:16px;background:#19372b;border-color:#19372b;border-radius:2px}
+.property-intro .button,.property-contact .button {gap:12px;padding-inline:16px;background:#174fba;border-color:#174fba;border-radius:2px}
 .property-intro .text-link {font-size:.91rem;text-decoration-thickness:1px;text-underline-offset:3px}
 .property-intro .text-link span {margin-inline-start:5px}
 .property-criteria {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,5vw,80px)}
-.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#182b23;font:400 clamp(2rem,3.8vw,3.45rem)/1.06 Georgia,serif;letter-spacing:-.035em}
+.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#14243d;font:400 clamp(2rem,3.8vw,3.45rem)/1.06 Georgia,serif;letter-spacing:-.035em}
 .property-criteria .lead {margin-top:15px;max-width:34ch}
-.property-criteria dl {margin:0;border-top:1px solid #d2cdbf}
-.property-criteria dl>div {display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:12px;padding:16px 0;border-bottom:1px solid #d2cdbf}
-.property-criteria dt {font-weight:700;color:#26382c}
-.property-criteria dd {margin:0;color:#4c564d}
+.property-criteria dl {margin:0;border-top:1px solid #d7e0ee}
+.property-criteria dl>div {display:grid;grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);gap:12px;padding:16px 0;border-bottom:1px solid #d7e0ee}
+.property-criteria dt {font-weight:700;color:#14243d}
+.property-criteria dd {margin:0;color:#44536a}
 .investor-home .investor-evaluate ol {gap:16px;max-width:56ch}
-.investor-home .section-contrast {background:#efede4}
-.investor-home .property-contact {border-color:#d7d3c8;border-radius:0;background:#f4efe4;padding:clamp(22px,5vw,58px)}
-.property-email {margin:10px 0 0;font-size:.92rem;color:#43584a}
+.investor-home .section-contrast {background:#f1f5fa}
+.investor-home .property-contact {border-color:#d7e0ee;border-radius:0;background:#ffffff;padding:clamp(22px,5vw,58px)}
+.property-email {margin:10px 0 0;font-size:.92rem;color:#44536a}
 .property-email a {text-underline-offset:3px}
 @media (max-width:760px) {
   .property-hero-grid,.property-criteria {grid-template-columns:1fr}
@@ -109,24 +109,24 @@
   .site-header .language-inner > span {display:none}
 }
 
-/* Mason Torres investor home: warm paper, ink and a purpose-built elevation. */
-.investor-home {background:#f8f5ee;color:#172729}
-.property-hero {padding:clamp(38px,6.7vw,100px) 0;background:#f8f5ee;border-color:#d8d0c2}
+/* Archived investor home palette: white canvas, ink and cobalt. */
+.investor-home {background:#ffffff;color:#14243d}
+.property-hero {padding:clamp(38px,6.7vw,100px) 0;background:#ffffff;border-color:#d7e0ee}
 .property-hero-grid {grid-template-columns:minmax(0,1fr) minmax(0,.91fr);gap:clamp(26px,5vw,76px)}
-.property-intro .eyebrow {color:#994426;letter-spacing:.18em;font-size:.74rem}
-.property-intro h1 {max-width:14ch;color:#18292b;font-size:clamp(2.85rem,5.2vw,5.15rem);letter-spacing:-.055em;line-height:1.03;text-wrap:initial;overflow-wrap:break-word;hyphens:auto}
-.property-lead {max-width:40ch;color:#374744}
-.property-intro .button-primary,.property-contact .button-primary {background:#9f4027;border-color:#9f4027;color:#fff7ed}
-.property-intro .button-primary:hover,.property-contact .button-primary:hover {background:#7f2f1a;border-color:#7f2f1a}
-.property-elevation {margin:0;padding:clamp(12px,2.75vw,30px);min-width:0;background:#1b2e2f;color:#dfe8dd;box-shadow:7px 7px 0 #ded6c8}
-.elevation-head,.property-elevation figcaption {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;color:#dbe6dd;font-size:clamp(.7rem,1.25vw,.85rem);letter-spacing:.065em}
-.elevation-head {padding-bottom:12px;border-bottom:1px solid #536e68;font-weight:650}
-.elevation-head span:last-child,.property-elevation figcaption span:last-child {color:#efb69c;font-variant-numeric:tabular-nums}
-.property-elevation figcaption {border-top:1px solid #536e68;padding-top:12px}
-.elevation-drawing {display:block;width:100%;height:auto;color:#dce5d9}
-.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#18292b}
-.investor-home .section-contrast {background:#eae8df}
-.investor-home .property-contact {background:#eee6d8;border-color:#d8cabb}
+.property-intro .eyebrow {color:#285690;letter-spacing:.18em;font-size:.74rem}
+.property-intro h1 {max-width:14ch;color:#14243d;font-size:clamp(2.85rem,5.2vw,5.15rem);letter-spacing:-.055em;line-height:1.03;text-wrap:initial;overflow-wrap:break-word;hyphens:auto}
+.property-lead {max-width:40ch;color:#44536a}
+.property-intro .button-primary,.property-contact .button-primary {background:#174fba;border-color:#174fba;color:#ffffff}
+.property-intro .button-primary:hover,.property-contact .button-primary:hover {background:#143b88;border-color:#143b88}
+.property-elevation {margin:0;padding:clamp(12px,2.75vw,30px);min-width:0;background:#14243d;color:#ebf2ff;box-shadow:7px 7px 0 #d7e0ee}
+.elevation-head,.property-elevation figcaption {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px 12px;color:#ebf2ff;font-size:clamp(.7rem,1.25vw,.85rem);letter-spacing:.065em}
+.elevation-head {padding-bottom:12px;border-bottom:1px solid #63758f;font-weight:650}
+.elevation-head span:last-child,.property-elevation figcaption span:last-child {color:#c5d6f0;font-variant-numeric:tabular-nums}
+.property-elevation figcaption {border-top:1px solid #63758f;padding-top:12px}
+.elevation-drawing {display:block;width:100%;height:auto;color:#ebf2ff}
+.property-criteria h2,.investor-home .investor-evaluate h2,.property-contact h2 {color:#14243d}
+.investor-home .section-contrast {background:#f1f5fa}
+.investor-home .property-contact {background:#ffffff;border-color:#d7e0ee}
 @media(max-width:850px) {
  .property-hero-grid {gap:25px}
  .property-intro h1 {font-size:clamp(2.35rem,5.8vw,4rem)}
@@ -134,14 +134,14 @@
 @media(max-width:680px) {
  .property-hero-grid {grid-template-columns:1fr}
  .property-intro h1 {font-size:clamp(2.45rem,8.5vw,3.9rem)}
- .property-elevation {max-width:540px;box-shadow:4px 4px 0 #ded6c8}
+ .property-elevation {max-width:540px;box-shadow:4px 4px 0 #d7e0ee}
 }
 
 /* Rental calculator: native inputs and visible labels, no tracking or submission. */
 .rental-screen-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:start;margin-top:1.5rem}
 .rental-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
 .rental-fields label{display:block;font-weight:700;line-height:1.35;margin-bottom:.5rem}
-.rental-fields input{display:block;width:100%;min-width:0;min-height:44px;border:1px solid #647067;border-radius:4px;background:#fff;color:#172720;padding:.65rem;font:inherit}
+.rental-fields input{display:block;width:100%;min-width:0;min-height:44px;border:1px solid #63758f;border-radius:4px;background:#fff;color:#14243d;padding:.65rem;font:inherit}
 .rental-fields input:focus-visible,.rental-fields button:focus-visible{outline:3px solid #223e94;outline-offset:3px}
 .rental-fields p{font-size:.9rem;line-height:1.45;margin:.4rem 0 0}
 .rental-fields button{min-height:44px;justify-self:start}
