@@ -1,3 +1,3 @@
-import InvestorHome, { investorMetadata } from "@/components/InvestorHome";
-export const metadata = investorMetadata("es");
-export default function Page() { return <InvestorHome locale="es" />; }
+import BusinessHome, { businessMetadata } from "@/components/BusinessHome";
+export const metadata = businessMetadata("es");
+export default function Page() { return <BusinessHome locale="es" />; }

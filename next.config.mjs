@@ -16,6 +16,14 @@ const nextConfig = {
         destination: "https://masondtorres.com/:path*",
         permanent: true
       },
+      // Real-estate resources and older language homes are paused, not deleted.
+      { source: "/de/sevierville-duplex-checklist", destination: "/sevierville-duplex-checklist", permanent: false },
+      { source: "/pt-br/sevierville-duplex-checklist", destination: "/sevierville-duplex-checklist", permanent: false },
+      { source: "/fr/sevierville-duplex-checklist", destination: "/sevierville-duplex-checklist", permanent: false },
+      { source: "/de", destination: "/", permanent: false },
+      { source: "/pt-br", destination: "/", permanent: false },
+      { source: "/fr", destination: "/", permanent: false },
+      { source: "/investor-share", destination: "/opengraph-image", permanent: false },
       { source: "/books", destination: "https://towersbooks.com/books", permanent: true },
       { source: "/books/:slug", destination: "https://towersbooks.com/books/:slug", permanent: true },
       { source: "/projects", destination: "https://towersbooks.com/projects", permanent: true },

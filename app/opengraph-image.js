@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Mason Torres — Books, Projects & Resources";
+export const alt = "Mason Torres · Free Small Business Tools";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -16,19 +16,19 @@ export default function Image() {
           justifyContent: "space-between",
           padding: "72px 84px",
           color: "#ffffff",
-          background: "#1d2922",
+          background: "#14243d",
           fontFamily: "Arial, Helvetica, sans-serif"
         }}
       >
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
-          <div style={{ fontSize: 30, fontWeight: 700, letterSpacing: 2, textTransform: "uppercase", color: "#c9d8ce" }}>
+          <div style={{ fontSize: 30, fontWeight: 700, letterSpacing: 2, textTransform: "uppercase", color: "#c5d6f0" }}>
             Mason Torres
           </div>
           <div style={{ maxWidth: 980, fontSize: 72, lineHeight: 1.05, fontWeight: 700 }}>
-            Books, Projects & Resources
+            Free Small Business Tools
           </div>
         </div>
-        <div style={{ fontSize: 30, color: "#d7e1da" }}>
+        <div style={{ fontSize: 30, color: "#ebf2ff" }}>
           masondtorres.com
         </div>
       </div>
