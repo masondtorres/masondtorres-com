@@ -1,5 +1,6 @@
 import BusinessCalculator from "@/components/BusinessCalculator";
 import {toolsCopy} from "@/lib/business-copy";
+import {invoiceCopy} from "@/lib/invoice-copy";
 const base="https://masondtorres.com";
 const canonical={en:base+"/",es:base+"/es"};
 export function businessMetadata(locale) {
@@ -8,13 +9,14 @@ export function businessMetadata(locale) {
 }
 export default function BusinessHome({locale}) {
  const c=toolsCopy[locale];
+ const invoice=invoiceCopy[locale], invoiceHref=locale==="es"?"/es/tools/invoice":"/tools/invoice";
  const url=canonical[locale];
  const graph={"@context":"https://schema.org","@type":"WebPage","@id":url+"#page",url,name:c.title,description:c.description,inLanguage:locale,isPartOf:{"@id":base+"/#website"}};
  return <div className="business-home">
    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(graph)}}/>
    <section className="business-intro shell">
      <div><p className="business-kicker">{c.nav}</p><h1>{c.heading}</h1><p className="business-lead">{c.intro}</p></div>
-     <aside className="business-quick"><h2>{c.start}</h2><ol>{c.tools.map(t=><li key={t.id}><a href={"#"+t.id}>{t.title}<span aria-hidden="true">↓</span></a></li>)}</ol></aside>
+     <aside className="business-quick"><h2>{c.start}</h2><ol>{c.tools.map(t=><li key={t.id}><a href={"#"+t.id}>{t.title}<span aria-hidden="true">↓</span></a></li>)}<li><a href={invoiceHref}>{invoice.title}<span aria-hidden="true">→</span></a></li></ol></aside>
    </section>
    <div className="business-private"><div className="shell">{c.privacy}</div></div>
    <div className="shell business-tools" id="tools">
@@ -23,6 +25,7 @@ export default function BusinessHome({locale}) {
        <BusinessCalculator locale={locale} index={index} />
        <div className="business-explain"><p>{t.formula}</p><p>{t.example}</p></div>
      </section>)}
+     <section className="business-tool" aria-labelledby="invoice-link-title"><div className="business-tool-heading"><p className="business-kicker">04</p><h2 id="invoice-link-title">{invoice.title}</h2><p>{invoice.meta}</p><a className="business-tools-link" href={invoiceHref}>{invoice.title} →</a></div></section>
      <p className="business-note">{c.note}</p>
    </div>
    <section id="resources" className="business-resources"><div className="shell">
