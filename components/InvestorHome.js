@@ -79,6 +79,7 @@ export default function InvestorHome({locale}) {
           <p>{freeLead}</p>
           <ol>{guide[locale].steps.map(([label]) => <li key={label}>{label}</li>)}</ol>
           <a className="button button-primary" href={guideHref(locale)}>{guideLabels[locale]}</a>
+          {(locale === "en" || locale === "es") && <p><a className="text-link" href={guideHref(locale)+"#cashflow"}>{locale==="en"?"Free rental cash-flow check":"Calculadora gratuita de flujo de caja de alquiler"}</a></p>}
         </aside>
       </div>
     </section>

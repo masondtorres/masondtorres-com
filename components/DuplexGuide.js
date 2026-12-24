@@ -1,3 +1,4 @@
+import RentalScreen from "@/components/RentalScreen";
 import { guide, guideSources } from "@/lib/duplex-guide";
 import { guideHref, guideLanguages } from "@/lib/duplex-routing";
 import { hrefs, languageTags } from "@/lib/locales";
@@ -42,6 +43,7 @@ export default function DuplexGuide({locale}) {
         {d.tools.map((label,i)=><li key={label}><a href={guideSources[i]}>{label}</a></li>)}
       </ul>{locale!=="en" && <p className="investor-note">{d.sourceNote}</p>}</aside>
     </div>
+    {(locale === "en" || locale === "es") && <RentalScreen locale={locale} />}
     <section className="section section-contrast"><div className="shell">
       <h2>{d.ask}</h2><p className="lead compact">{d.lead}</p>
       <div className="actions"><a className="button button-primary" href={propertyMail}>{d.submit}</a></div>
