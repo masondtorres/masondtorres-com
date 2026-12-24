@@ -3,10 +3,10 @@ import {toolsCopy} from "@/lib/business-copy";
 import {invoiceCopy} from "@/lib/invoice-copy";
 const base="https://masondtorres.com";
 const canonical={en:base+"/",es:base+"/es"};
-const journalUrl="https://memory-keeper-journal.masondtorres.chatgpt.site/";
+const journalUrl="/memory-keeper";
 const journalCopy={
- en:{label:"Family & personal",title:"Memory Keeper Journal",desc:"Keep family stories, photos and voices, and a separate gratitude and prayer journal. Your entries stay in your browser; download backups before changing devices. No account required.",action:"Open Memory Keeper"},
- es:{label:"Familia y vida personal",title:"Memory Keeper: diario de recuerdos",desc:"Guarda historias familiares, fotos y voces, además de un diario separado de gratitud y oración. Las entradas se guardan en tu navegador; descarga copias antes de cambiar de dispositivo. No necesitas una cuenta. La interfaz está en inglés.",action:"Abrir Memory Keeper"}
+ en:{label:"Family & personal",title:"Memory Keeper Journal",desc:"Keep family stories, photos and voices, and a separate prayer journal. No account is required. Your entries stay on your device; Memory Keeper does not upload, collect on a server, sell or share them. Ordinary hosting may process technical request data. Back up before changing devices or clearing your browser.",action:"Open Memory Keeper",legacy:"Have entries in the previous journal? Open it and export your backup."},
+ es:{label:"Familia y vida personal",title:"Memory Keeper: diario de recuerdos",desc:"Guarda historias familiares, fotos y voces, y un diario separado de oración. No necesitas una cuenta. Las entradas permanecen en tu dispositivo; Memory Keeper no las sube, recoge en un servidor, vende ni comparte. El alojamiento web puede procesar datos técnicos de solicitudes. Descarga copias antes de cambiar de dispositivo o borrar datos del navegador. La interfaz está en inglés.",action:"Abrir Memory Keeper",legacy:"¿Tienes entradas en el diario anterior? Ábrelo y exporta una copia."}
 };
 export function businessMetadata(locale) {
  const c=toolsCopy[locale];
@@ -33,7 +33,7 @@ export default function BusinessHome({locale}) {
      <section className="business-tool" aria-labelledby="invoice-link-title"><div className="business-tool-heading"><p className="business-kicker">04</p><h2 id="invoice-link-title">{invoice.title}</h2><p>{invoice.meta}</p><a className="business-tools-link" href={invoiceHref}>{invoice.title} →</a></div></section>
      <p className="business-note">{c.note}</p>
    </div>
-   <div className="shell"><section className="business-tool" id="memory-keeper" aria-labelledby="memory-keeper-title"><div className="business-tool-heading"><p className="business-kicker">{journal.label}</p><h2 id="memory-keeper-title">{journal.title}</h2><p>{journal.desc}</p><a className="business-tools-link" href={journalUrl} referrerPolicy="no-referrer">{journal.action}</a></div></section></div>
+   <div className="shell"><section className="business-tool" id="memory-keeper" aria-labelledby="memory-keeper-title"><div className="business-tool-heading"><p className="business-kicker">{journal.label}</p><h2 id="memory-keeper-title">{journal.title}</h2><p>{journal.desc}</p><a className="business-tools-link" href={journalUrl} referrerPolicy="no-referrer">{journal.action}</a><p><a href="https://memory-keeper-journal.masondtorres.chatgpt.site/" referrerPolicy="no-referrer">{journal.legacy}</a></p></div></section></div>
    <section id="resources" className="business-resources"><div className="shell">
       <h2>{c.resources}</h2><ul>
       <li id="publishing"><a href="https://towersbooks.com/">{c.books}</a></li>
