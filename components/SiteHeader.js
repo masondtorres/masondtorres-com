@@ -19,6 +19,6 @@ export function SiteHeader(){
  <nav className="nav-desktop" aria-label={ui.primary}>{menu()}</nav>
  <details className="nav-menu" onKeyDown={closeOnEscape}><summary>{ui.menu}</summary><nav aria-label={ui.primary}>{menu()}</nav></details>
  </div><div className="shell language-controls"><details className="language-menu" onKeyDown={closeOnEscape}><summary>{ui.language}<span aria-hidden="true">⌄</span></summary>
- <nav aria-label={ui.language}>{["en","es"].map(id=><Link href={hrefs[id]} lang={id} hrefLang={id} key={id} aria-current={locale===id?"page":undefined} onClick={close}>{locales[id].endonym}</Link>)}</nav>
+ <nav aria-label={ui.language}>{["en","es"].map(id=><Link href={path.endsWith("/tools/invoice")?(id==="es"?"/es/tools/invoice":"/tools/invoice"):hrefs[id]} lang={id} hrefLang={id} key={id} aria-current={locale===id?"page":undefined} onClick={close}>{locales[id].endonym}</Link>)}</nav>
  </details></div></header>;
 }

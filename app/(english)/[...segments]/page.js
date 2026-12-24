@@ -253,7 +253,7 @@ export default async function CatchAllPage({ params }) {
     return (
       <section className="shell section prose-page">
         <h1>Privacy</h1>
-        <p>This website does not require an account or accept payments. The small-business calculators run in your browser, do not store or transmit the figures you enter, and reset when you leave or clear them. If a request form is added later, this page will be updated before that form is made public.</p>
+        <p>This website does not require an account or accept payments. The small-business calculators and invoice maker run in your browser. These tools do not store or send the details you enter. Save your own invoice copy before leaving or clearing the page. If a request form is added later, this page will be updated before that form is made public.</p>
         <p>Amazon and other external links open third-party websites governed by their own privacy policies and terms.</p>
       </section>
     );
