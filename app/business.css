@@ -1,0 +1,49 @@
+/* Utility home: readable editorial layout, white canvas, ink and cobalt only. */
+.business-home{background:#fff;color:#14243d;font-size:1.075rem}
+.business-home .shell{max-width:1120px}
+.business-home a{color:#164eae;text-decoration-thickness:1.5px;text-underline-offset:3px}
+.business-home a:focus-visible,.business-home button:focus-visible,.business-home input:focus-visible{outline:3px solid #1759cf;outline-offset:3px}
+.business-intro{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(230px,1fr);gap:clamp(36px,7vw,100px);align-items:center;padding-block:clamp(48px,8vw,94px)}
+.business-kicker{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:#285690;margin:0 0 12px}
+.business-intro h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(3rem,7.5vw,5.5rem);letter-spacing:-.055em;line-height:1.02;margin:0;color:#14243d}
+.business-lead{font-size:clamp(1.18rem,2vw,1.45rem);max-width:38rem;line-height:1.6;margin:20px 0 0;color:#35445a}
+.business-quick{border-left:3px solid #185ac8;padding-left:26px}
+.business-quick h2{font-family:Arial,Helvetica,sans-serif;font-size:1.18rem}
+.business-quick ol{list-style:none;padding:0;margin:16px 0 0}
+.business-quick li{border-bottom:1px solid #d7e0ee}
+.business-quick li a{display:flex;justify-content:space-between;align-items:center;min-height:50px;gap:12px;text-decoration:none;font-weight:700}
+.business-quick li a:hover{text-decoration:underline}
+.business-private{background:#eaf1fc;color:#1d3558;padding:16px 0;font-weight:600;font-size:.97rem}
+.business-tool{padding:clamp(38px,6vw,66px) 0;border-bottom:1px solid #dce4ee;scroll-margin-top:16px}
+.business-tool-heading h2,.business-resources h2,.business-contact h2{font-family:Arial,Helvetica,sans-serif;font-size:clamp(1.75rem,4vw,2.7rem);letter-spacing:-.035em;line-height:1.1}
+.business-tool-heading p:not(.business-kicker){max-width:68ch;margin:12px 0 26px}
+.business-calculator{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:clamp(20px,5vw,62px);align-items:start}
+.business-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 22px}
+.business-fields label{display:block;font-weight:700;line-height:1.35;margin-bottom:8px}
+.business-fields input{display:block;width:100%;min-width:0;min-height:48px;border:1px solid #63758f;border-radius:4px;background:#fff;color:#14243d;padding:.7rem;font:inherit}
+.business-fields p{font-size:.92rem;color:#44536a;line-height:1.5;margin:7px 0 0}
+.business-reset{min-height:44px;width:max-content;border:1px solid #285690;padding:8px 25px;border-radius:4px;background:#fff;color:#164eae;font:inherit;font-weight:700;cursor:pointer;align-self:end}
+.business-reset:hover{background:#eaf1fc}
+.business-result{min-width:0;padding:26px;background:#14243d;color:white;border-radius:5px}
+.business-result h3{font-family:Arial,Helvetica,sans-serif;font-size:1.15rem;color:white}
+.business-result p{color:#ebf2ff}
+.business-result dl{margin:12px 0 0}
+.business-result dl div{border-bottom:1px solid #6c7d94;padding:10px 0}
+.business-result dt{font-weight:700;font-size:.9rem;color:#c5d6f0}
+.business-result dd{margin:4px 0;font-size:clamp(1.45rem,3vw,2.2rem);font-weight:700;overflow-wrap:anywhere}
+.business-explain{font-size:.94rem;max-width:85ch;margin-top:20px;color:#35445a}
+.business-explain p{margin:6px 0}
+.business-note{font-size:.92rem;max-width:85ch;padding:20px 0 34px;color:#35445a}
+.business-resources{background:#f1f5fa;padding:44px 0}
+.business-resources ul{list-style:none;padding:0;margin:24px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.business-resources a{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.business-resources p{font-size:.93rem;margin:0}
+.business-contact{padding-block:44px}
+.site-header .business-tools-link{background:#174fba;color:#fff;min-height:44px;padding:9px 16px;border-radius:4px;display:inline-flex;align-items:center}
+.site-header .business-tools-link:hover{background:#143b88}
+.site-header.business-header .brand{font-family:Arial,Helvetica,sans-serif;color:#14243d;font-size:1.4rem;letter-spacing:-.035em}
+.site-header.business-header .nav-menu>summary{background:#174fba;border-color:#174fba;color:#fff}
+.site-header.business-header .language-menu>summary{background:white;color:#14243d;border-color:#63758f}
+.site-header.business-header .language-menu>nav a[aria-current]{background:#eaf1fc}
+@media(max-width:760px){.business-intro,.business-calculator{grid-template-columns:1fr}.business-quick{padding-left:20px}.business-fields,.business-resources ul{grid-template-columns:1fr}.business-intro{padding-block:44px}.business-result{padding:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
