@@ -120,7 +120,7 @@ export async function generateMetadata({ params }) {
     return {
       title: pages[section][0],
       description: pages[section][1],
-      alternates: { canonical: url },
+      alternates: { canonical: url, ...(section === "privacy" && !slug ? { languages: { en: `${baseUrl}/privacy`, es: `${baseUrl}/es/privacy`, "x-default": `${baseUrl}/privacy` } } : {}) },
       openGraph: {
         title: pages[section][0],
         description: pages[section][1],
@@ -254,7 +254,9 @@ export default async function CatchAllPage({ params }) {
       <section className="shell section prose-page">
         <h1>Privacy</h1>
         <p>This website does not require an account or accept payments. The small-business calculators and invoice maker run in your browser. These tools do not store or send the details you enter. Save your own invoice copy before leaving or clearing the page. If a request form is added later, this page will be updated before that form is made public.</p>
+        <p>Memory Keeper stores stories, prayers, photos and recordings locally in this browser. It is not encrypted cloud storage. Anyone with access to this browser profile may be able to read the entries. Export a private backup before switching devices or clearing browser data. Hosting may process technical information such as IP addresses and browser details.</p>
         <p>Amazon and other external links open third-party websites governed by their own privacy policies and terms.</p>
+        <p><Link href="/es/privacy" lang="es" hrefLang="es">Leer esta página en español</Link></p>
       </section>
     );
   }
