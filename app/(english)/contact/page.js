@@ -17,6 +17,10 @@ export default function ContactPage() {
       <p className="lead compact">
         For public and business inquiries, email <a href="mailto:masondtorres@duck.com">masondtorres@duck.com</a>.
       </p>
+      <div className="actions">
+        <a className="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdpsxAu5RCDmZQUoa7jmFtAvUZwTCl08F8sw0qfe4W8-b3CWA/viewform">Send a business or public inquiry</a>
+      </div>
+      <p>The form opens Google Forms and saves the information you choose to submit privately for review and reply. Do not include payment details, contracts, confidential business records, passwords, private personal records or identity numbers. It is not an investment application, financial or legal service.</p>
     </section>
   );
 }
